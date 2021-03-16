@@ -5,3 +5,4 @@
 | https://reactnative.dev/docs/getting-started | React Native modules | Hamish |
 | https://docs.expo.io/guides/splash-screens/ | Splash Screen walkthrough | Hamish |
 | https://reactnative.dev/docs/testing-overview | React Native Testing | Dan |
+| https://github.com/oblador/react-native-animatable | Potential animations | Salar |
