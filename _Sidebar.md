@@ -2,7 +2,7 @@
 [Team Charter](https://github.com/SalarGhotaslo/Guilt_Trip/wiki/Team-Charter).  
 
 ## Resources
-[Resources](https://github.com/SalarGhotaslo/Guilt_Trip/wiki/Resources).   
+[Useful documents](https://github.com/SalarGhotaslo/Guilt_Trip/wiki/Resources).   
 
 ## Retros
 
