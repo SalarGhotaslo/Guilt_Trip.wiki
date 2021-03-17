@@ -1,8 +1,8 @@
 ## [Wiki Home](https://github.com/SalarGhotaslo/Guilt_Trip/wiki)    
-[Team Charter](https://github.com/SalarGhotaslo/Guilt_Trip/wiki/Team-Charter).  
+[Team Charter](https://github.com/SalarGhotaslo/Guilt_Trip/wiki/Team-Charter)  
 
 ## Resources
-[Useful documents](https://github.com/SalarGhotaslo/Guilt_Trip/wiki/Resources).   
+[Useful documents](https://github.com/SalarGhotaslo/Guilt_Trip/wiki/Resources)    
 
 ## Retros
 
