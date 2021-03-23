@@ -3,7 +3,7 @@
 [Tech stack](https://github.com/SalarGhotaslo/Guilt_Trip/wiki/Tech-stack)  
 
 ## Resources
-[Useful documents](https://github.com/SalarGhotaslo/Guilt_Trip/wiki/Resources)    
+[Useful documents](https://github.com/SalarGhotaslo/Guilt_Trip/wiki/Useful-documents)
 
 ## Retros
 [2021-03-15 Retro](https://github.com/SalarGhotaslo/Guilt_Trip/wiki/2021-03-15-Retro)     
