@@ -13,6 +13,7 @@
 [2021-03-19 Retro](https://github.com/SalarGhotaslo/Guilt_Trip/wiki/2021-03-19-Retro)   
 [2021-03-22 Retro](https://github.com/SalarGhotaslo/Guilt_Trip/wiki/2021-03-22-Retro)   
 [2021-03-23 Retro](https://github.com/SalarGhotaslo/Guilt_Trip/wiki/2021-03-23-Retro)
+[2021-03-24 Retro](https://github.com/SalarGhotaslo/Guilt_Trip/wiki/2021-03-24-Retro)
 
 
 ## Additional information
