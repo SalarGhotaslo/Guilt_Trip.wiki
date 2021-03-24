@@ -7,4 +7,5 @@
 6. Make app splash screen.
 7. refactor fancy alert.
 8. change sloths, we have two variables named sloths.
-9. move both unsubscribes into the same function
+9. move both unsubscribes into the same function.
+10. make all svgs = () => {}.
