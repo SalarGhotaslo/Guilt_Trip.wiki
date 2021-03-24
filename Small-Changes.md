@@ -10,3 +10,4 @@
 9. move both unsubscribes into the same function.
 10. make all svgs = () => {}.
 11. get rid off uneeded imports.
+12. remove cypress
